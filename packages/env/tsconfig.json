@@ -1,0 +1,3 @@
+{
+  "extends": "@centro-estudos-1maio/config/tsconfig.base.json"
+}
